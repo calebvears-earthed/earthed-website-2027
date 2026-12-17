@@ -18,5 +18,5 @@ Static site. No build step.
    - A record  @   → 76.76.21.21
    - CNAME     www → cname.vercel-dns.com
 
-## Contact form
-The enquiry form is front-end only. To make it send, point it at Formspree / Web3Forms or a Vercel serverless function.
+## Contact
+The homepage contact block links to calebvears@earthedhv.au and 0433 839 284, with a button that copies the email address. No third-party form service or secret is required.
